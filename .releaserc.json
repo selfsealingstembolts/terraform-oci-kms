@@ -1,0 +1,7 @@
+{
+  "branches": ["main"],
+
+  "extends": ["@semantic-release/gitlab-config"],
+
+  "tagFormat": "${version}"
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "local>renovate-presets/renovate-config:global-default",
+    "local>renovate-presets/renovate-config:gitlab-ci",
+    "local>renovate-presets/renovate-config:inline-tags",
+    "local>renovate-presets/renovate-config:automerge",
+    ":automergeMinor"
+  ]
+}
